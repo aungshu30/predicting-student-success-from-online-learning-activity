@@ -1,0 +1,7 @@
+# Python 3.11; Spark also needs Java 17 (e.g. Eclipse Temurin JDK 17)
+pyspark==3.5.3
+numpy<2
+pandas<2.3
+scikit-learn
+matplotlib
+notebook
